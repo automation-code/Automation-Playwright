@@ -20,34 +20,35 @@ test('get started link', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 });
 ```
+
 ### Basic Actions
 
-| Action	                | Description                     |
-|-------------------------|---------------------------------|
+| Action                  | Description                     |
+| ----------------------- | ------------------------------- |
 | locator.check()         | Check the input checkbox        |
-| locator.click()         |	Click the element               |
+| locator.click()         | Click the element               |
 | locator.uncheck()       | Uncheck the input checkbox      |
-| locator.hover()	        | Hover mouse over the element    |
-| locator.fill()	        | Fill the form field, input text |
-| locator.focus()	        | Focus the element               |
-| locator.press()	        | Press single key                |
-| locator.setInputFiles() |	Pick files to upload            |
-| locator.selectOption()	| Select option in the drop down  |
+| locator.hover()         | Hover mouse over the element    |
+| locator.fill()          | Fill the form field, input text |
+| locator.focus()         | Focus the element               |
+| locator.press()         | Press single key                |
+| locator.setInputFiles() | Pick files to upload            |
+| locator.selectOption()  | Select option in the drop down  |
 
 ### Assertions
 
 | Assertion                         | Description                       |
-|-----------------------------------|-----------------------------------|
-| expect(locator).toBeChecked()	    | Checkbox is checked               |
-| expect(locator).toBeEnabled()	    | Control is enabled                |
-| expect(locator).toBeVisible()	    | Element is visible                |
-| expect(locator).toContainText()	  | Element contains text             |
-| expect(locator).toHaveAttribute()	| Element has attribute             |
-| expect(locator).toHaveCount()	    | List of elements has given length |
-| expect(locator).toHaveText()	    | Element matches text              |
-| expect(locator).toHaveValue()	    | Input element has value           |
-| expect(page).toHaveTitle()	      | Page has title                    |
-| expect(page).toHaveURL()	        | Page has URL                      |
+| --------------------------------- | --------------------------------- |
+| expect(locator).toBeChecked()     | Checkbox is checked               |
+| expect(locator).toBeEnabled()     | Control is enabled                |
+| expect(locator).toBeVisible()     | Element is visible                |
+| expect(locator).toContainText()   | Element contains text             |
+| expect(locator).toHaveAttribute() | Element has attribute             |
+| expect(locator).toHaveCount()     | List of elements has given length |
+| expect(locator).toHaveText()      | Element matches text              |
+| expect(locator).toHaveValue()     | Input element has value           |
+| expect(page).toHaveTitle()        | Page has title                    |
+| expect(page).toHaveURL()          | Page has URL                      |
 
 ### Test Isolation
 
@@ -86,6 +87,7 @@ test.describe('navigation', () => {
 ```
 
 ### Generating tests using Codegen
+
 Codegen analyzes the rendered page and recommends the best locator, prioritizing role, text, and test id locators. When multiple elements match a locator, the generator improves it to uniquely identify the target element, reducing test failures and flakiness.
 
 ```
