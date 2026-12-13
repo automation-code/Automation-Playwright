@@ -103,15 +103,15 @@ npx playwright test --headed
 To specify which browser you would like to run your tests on, use the --project flag followed by the browser name.
 
 ```
-npx playwright test --project webkit
-npx playwright test --project firefox
+npx playwright test --project=webkit
+npx playwright test --project=firefox
 npx playwright test --project=chromium
 ```
 
 To specify multiple browsers to run your tests on, use the --project flag multiple times followed by each browser name.
 
 ```
-npx playwright test --project webkit --project firefox --project=chromium
+npx playwright test --project=webkit --project=firefox --project=chromium
 ```
 
 ### Run Playwright specific tests
