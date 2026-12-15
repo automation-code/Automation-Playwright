@@ -1,6 +1,6 @@
 ## Automation Playwright
 
-### Some useful powershell command
+#### Some useful powershell command
 
 **Set powershell execution policy**
 
@@ -8,19 +8,18 @@
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
-**Skip playwright browser download**
-
+**Disable SSL/TLS Certificate Verification**
 ```
-$env:PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD="1"
+$env:NODE_TLS_REJECT_UNAUTHORIZED="0"
 ```
 
 **Store browsers in a custom folder**
 
 ```
-$env:PLAYWRIGHT_BROWSERS_PATH="C:\browsers"
+$env:PLAYWRIGHT_BROWSERS_PATH="C:\pw-browsers"
 ```
 
-### Set github global parameters
+#### Set github global parameters
 
 ```
 git config --global user.name "<user-name>"
@@ -28,20 +27,20 @@ git config --global user.email "<user-email>"
 git config --global user.password "<user-password>"
 ```
 
-### Clone github repository from remote to local
+#### Clone github repository from remote to local
 
 ```
 git clone https://github.com/automation-code/Automation-Playwright.git
 ```
 
-### Setup project after clone repository from remote to local
+#### Setup project after clone repository from remote to local
 
 ```
 cd Automation-Playwright
 npm install
 ```
 
-### Pull latest code from target branch
+#### Pull latest code from target branch
 
 ```
 git branch --show-current
@@ -50,7 +49,7 @@ git checkout "<branch-name>"
 git pull origin "<branch-name>"
 ```
 
-### Push local code to remote repository
+#### Push local code to remote repository
 
 ```
 git init
@@ -61,44 +60,44 @@ git remote add origin https://github.com/automation-code/Automation-Playwright.g
 git push -u origin main
 ```
 
-### Installing Playwright
+#### Installing Playwright
 
 ```
 npm init playwright@latest
 ```
 
-### Check Playwright installed version
+#### Check Playwright installed version
 
 ```
 npx playwright --version
 ```
 
-### Update Playwright
+#### Update Playwright
 
 ```
 npm install -D @playwright/test@latest
 npx playwright install --with-deps
 ```
 
-### Run Playwright Test
+#### Run Playwright Test
 
 ```
 npx playwright test
 ```
 
-### Run Playwright Test in UI Mode
+#### Run Playwright Test in UI Mode
 
 ```
 npx playwright test --ui
 ```
 
-### Run Playwright test headed mode
+#### Run Playwright test headed mode
 
 ```
 npx playwright test --headed
 ```
 
-### Run Playwright tests on different browsers
+#### Run Playwright tests on different browsers
 
 To specify which browser you would like to run your tests on, use the --project flag followed by the browser name.
 
@@ -114,7 +113,7 @@ To specify multiple browsers to run your tests on, use the --project flag multip
 npx playwright test --project=webkit --project=firefox --project=chromium
 ```
 
-### Run Playwright specific tests
+#### Run Playwright specific tests
 
 Run a single test file, pass in the test file name that you want to run.
 
@@ -152,7 +151,7 @@ Disable parallelization
 npx playwright test --workers=1
 ```
 
-### Run Playwright last failed tests
+#### Run Playwright last failed tests
 
 To run only the tests that failed in the last test run, first run your tests and then run them again with the --last-failed flag.
 
@@ -160,7 +159,7 @@ To run only the tests that failed in the last test run, first run your tests and
 npx playwright test --last-failed
 ```
 
-### Run in debug mode with Playwright Inspector
+#### Run in debug mode with Playwright Inspector
 
 To debug all tests, run the Playwright test command followed by the --debug flag.
 
@@ -180,13 +179,13 @@ To debug a specific test from the line number where the test is defined, add a c
 npx playwright test example.spec.ts:10 --debug
 ```
 
-### Get help
+#### Clear playwright cache
 
 ```
-npx playwright test --help
+npx playwright clear-cache
 ```
 
-### Open HTML Test Reports
+#### Open HTML Test Reports
 
 ```
 npx playwright show-report
